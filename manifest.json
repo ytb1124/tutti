@@ -1,7 +1,8 @@
 {
- "version": "202611010816-4cfc383",
+ "version": "202611010816-4cfc383-notices.1",
  "protocol": 3,
  "files": [
+  "THIRD-PARTY-NOTICES.txt",
   "assets/ibm-plex-sans-cyrillic-400-normal-BTotfTJu.woff",
   "assets/ibm-plex-sans-cyrillic-400-normal-DZqxrq2p.woff2",
   "assets/ibm-plex-sans-cyrillic-500-normal-ByOcLdNv.woff",
